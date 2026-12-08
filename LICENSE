@@ -1,0 +1,80 @@
+REVISION VIDEO LAB NONCOMMERCIAL LICENSE 1.0
+
+Copyright (c) 2026 Albert Barbu. All rights reserved except as expressly granted
+below. This is a source-available, noncommercial licence, not an OSI-approved
+open-source licence.
+
+1. SCOPE
+
+"Project Material" means the original code, documentation, lesson scripts,
+designs and other original material in this repository to the extent Albert
+Barbu owns or is entitled to license the relevant rights. It excludes material
+identified as third-party material, including dependencies, model weights,
+third-party voices and the Manim submodule. Those materials keep their own
+licences; this licence neither restricts nor expands their independent licences.
+
+2. LIMITED PERMISSION
+
+You may use, copy, study, modify and redistribute Project Material solely for
+noncommercial purposes, provided that you retain this licence, the copyright
+notice and all applicable third-party notices. Modified versions must clearly
+identify their changes and remain subject to these restrictions for the Project
+Material and adaptations of it. You may not relicense Project Material to allow
+commercial use or grant anyone broader rights than this licence grants you.
+
+3. NO COMMERCIAL USE
+
+Commercial use is not permitted. "Commercial use" includes use intended for or
+directed toward commercial advantage, business operations, financial gain or
+monetary compensation, whether direct or indirect and whether or not profitable.
+It includes, without limitation:
+
+  a. selling, licensing, renting or otherwise commercially exploiting Project
+     Material, modifications, integrations or access to them;
+  b. providing a paid, advertising-supported, sponsored, monetised or business
+     service, product, course or platform using Project Material;
+  c. internal use in operating a business or performing paid client work;
+  d. using Project Material to produce monetised videos or other commercial
+     content, or to develop, train, evaluate or support a commercial AI system;
+  e. bundling Project Material into a commercial offering, even when this part
+     is labelled free, and commercial evaluation or development in anticipation
+     of one of the prohibited uses.
+
+There is no exception based on company size, revenue, lack of profit, educational
+branding, research branding, charity status or nonprofit status. Such entities
+may use Project Material only for activities that are themselves noncommercial.
+No commercial licence, implied permission or commercial relicensing right is
+granted by this licence. All commercial rights in Project Material are reserved.
+
+4. USER CONTENT AND OUTPUTS
+
+You keep any rights you independently hold in your own inputs. This licence does
+not claim ownership of them or of independently owned output. However, using
+Project Material for a commercial purpose is prohibited even if the resulting
+output contains none of the Project Material. Copies or adaptations of Project
+Material included in outputs remain subject to this licence.
+
+5. NO ENDORSEMENT
+
+This licence gives no right to use names, trademarks or branding to imply
+endorsement. Do not misrepresent the origin of Project Material or your changes.
+
+6. TERMINATION
+
+The permissions granted by this licence terminate automatically if you breach
+its conditions. On termination you must stop exercising those permissions.
+Termination does not excuse earlier breaches. Reinstatement requires express
+written permission from the relevant rights holder.
+
+7. NO WARRANTY OR LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, PROJECT MATERIAL IS PROVIDED "AS IS",
+WITHOUT WARRANTIES OF ANY KIND. THE RIGHTS HOLDERS ARE NOT LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM PROJECT MATERIAL OR ITS USE.
+
+8. RIGHTS RESERVED AND MANDATORY LAW
+
+All rights not expressly granted are reserved. Nothing in this licence overrides
+rights or exceptions that applicable law does not allow the rights holder to
+restrict. If a provision cannot be enforced, the remaining provisions continue
+to the extent permitted by law.
