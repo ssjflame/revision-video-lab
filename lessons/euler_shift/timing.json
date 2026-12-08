@@ -1,0 +1,38 @@
+[
+  {
+    "id": "define",
+    "start": 0.0,
+    "duration": 12,
+    "speech_duration": 8.67342403628118
+  },
+  {
+    "id": "power",
+    "start": 12.0,
+    "duration": 14,
+    "speech_duration": 12.263219954648527
+  },
+  {
+    "id": "multiply",
+    "start": 26.0,
+    "duration": 10.916145124716554,
+    "speech_duration": 9.916145124716554
+  },
+  {
+    "id": "apply",
+    "start": 36.91614512471655,
+    "duration": 12,
+    "speech_duration": 10.652743764172335
+  },
+  {
+    "id": "general",
+    "start": 48.91614512471655,
+    "duration": 14,
+    "speech_duration": 8.778412698412698
+  },
+  {
+    "id": "quiz",
+    "start": 62.91614512471655,
+    "duration": 13,
+    "speech_duration": 10.158775510204082
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "title": "Why an extra x shifts the Euler operator",
+  "scope": "A standalone prerequisite demonstration, not a reconstruction of the user's unseen lecture notes.",
+  "assumptions": ["x > 0", "The learner knows the power rule and x^a x^b = x^(a+b)."],
+  "voice": "Initial eSpeak timing draft; delivered video replaces the audio with offline Piper en_GB-alan-medium. Evaluate explanation separately from final voice selection.",
+  "segments": [
+    {"id": "define", "minimum_seconds": 12, "text": "Why does an extra x change the number we substitute? Meet delta: differentiate, then multiply by x. It is an instruction, not an ordinary number."},
+    {"id": "power", "minimum_seconds": 14, "text": "Try x squared. Differentiating gives two x. Multiplying by x gives two x squared. The power stays two, and two appears out front. In general, delta acting on x to the c gives c times x to the c."},
+    {"id": "multiply", "minimum_seconds": 10, "text": "Now multiply our original function by an extra x. x times x squared is x cubed. That extra x has changed the input. No mathematical teleportation required."},
+    {"id": "apply", "minimum_seconds": 12, "text": "Apply delta again. Differentiate x cubed to get three x squared. Multiply by x to get three x cubed. Now the number out front is three, because the current exponent is three."},
+    {"id": "general", "minimum_seconds": 14, "text": "So x to the c uses c. But x times x to the c is x to the c plus one, so it uses c plus one. Read the whole input before choosing the number."},
+    {"id": "quiz", "minimum_seconds": 13, "text": "Your turn. Delta acts on x times x cubed. What comes out? Pause if you need. Four x to the fourth: combine the powers first, then use the current exponent."}
+  ]
+}

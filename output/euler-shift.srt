@@ -1,0 +1,84 @@
+1
+00:00:00,250 --> 00:00:04,648
+Why does an extra x change the number we substitute?
+
+2
+00:00:04,648 --> 00:00:09,046
+Meet delta: differentiate, then multiply by x. It is an
+
+3
+00:00:09,046 --> 00:00:11,245
+instruction, not an ordinary number.
+
+4
+00:00:12,250 --> 00:00:15,635
+Try x squared. Differentiating gives two x. Multiplying by x
+
+5
+00:00:15,635 --> 00:00:19,019
+gives two x squared. The power stays two, and two
+
+6
+00:00:19,019 --> 00:00:22,404
+appears out front. In general, delta acting on x to
+
+7
+00:00:22,404 --> 00:00:25,450
+the c gives c times x to the c.
+
+8
+00:00:26,250 --> 00:00:29,997
+Now multiply our original function by an extra x. x
+
+9
+00:00:29,997 --> 00:00:33,743
+times x squared is x cubed. That extra x has
+
+10
+00:00:33,743 --> 00:00:36,366
+changed the input. No mathematical teleportation required.
+
+11
+00:00:37,166 --> 00:00:40,666
+Apply delta again. Differentiate x cubed to get three x
+
+12
+00:00:40,666 --> 00:00:44,166
+squared. Multiply by x to get three x cubed. Now
+
+13
+00:00:44,166 --> 00:00:47,666
+the number out front is three, because the current exponent
+
+14
+00:00:47,666 --> 00:00:48,366
+is three.
+
+15
+00:00:49,166 --> 00:00:52,394
+So x to the c uses c. But x times
+
+16
+00:00:52,394 --> 00:00:55,621
+x to the c is x to the c plus
+
+17
+00:00:55,621 --> 00:00:58,849
+one, so it uses c plus one. Read the whole
+
+18
+00:00:58,849 --> 00:01:00,463
+input before choosing the number.
+
+19
+00:01:03,166 --> 00:01:07,233
+Your turn. Delta acts on x times x cubed. What
+
+20
+00:01:07,233 --> 00:01:11,299
+comes out? Pause if you need. Four x to the
+
+21
+00:01:11,299 --> 00:01:15,366
+fourth: combine the powers first, then use the current
+exponent.
